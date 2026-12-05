@@ -1,7 +1,12 @@
 
 # 💻 About me:
-💻 I’m a Full-Stack Developer who loves building clean, fast, and modern web apps.
-🚀 Turning ideas into real, scalable projects and solving coding challenges is what keeps me motivated.
+## 💻 About Me
+
+I'm Amirali — a developer who turns ideas into modern, high-quality digital experiences.
+
+I build web applications and websites with a focus on clean code, thoughtful design, performance, and functionality. I enjoy solving complex problems, exploring new technologies, and transforming creative ideas into real-world projects.
+
+I believe great development is more than just writing code — it's about building things that make an impact. 🚀
 
 ## 🌐 Socials:
 
